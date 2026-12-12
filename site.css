@@ -286,8 +286,27 @@ body { background: var(--ds-page); }
 .ajit-app-name a { color: var(--ds-ink); text-decoration: none; }
 .ajit-app-name a:hover { text-decoration: underline; }
 .ajit-app-note { margin: 0; color: var(--ds-ink-2); font-size: 14px; line-height: 22px; }
-.ajit-app-meta { margin: 0; color: var(--ds-ink-2); font-size: 13px; line-height: 20px; font-weight: 600; }
-.ajit-app-more { align-self: flex-start; margin-top: 2px; color: var(--ds-ink-2); font-size: 14px; line-height: 22px; text-decoration: underline; text-underline-offset: 3px; }
+.ajit-app-meta { margin: 0; color: #1f1f1f; font-size: 15px; line-height: 22px; font-weight: 600; }
+.ajit-app-date-note { font-weight: 500; }
+.ajit-app-more {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-self: stretch;
+    min-height: 48px;
+    margin-top: 6px;
+    padding: 10px 16px;
+    border: 1px solid #b9b9b9;
+    border-radius: 12px;
+    background: #ffffff;
+    color: #101010;
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.ajit-app-icon { margin: 0 0 2px; font-size: 44px; line-height: 1.1; }
 @media (min-width: 768px) { .ajit-app-name { font-size: 26px; } }
 .ajit-dl {
     box-sizing: border-box;
