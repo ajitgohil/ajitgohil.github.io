@@ -307,6 +307,8 @@ body { background: var(--ds-page); }
     text-decoration: none;
 }
 .ajit-app-icon { margin: 0 0 2px; font-size: 44px; line-height: 1.1; }
+.ajit-app-perm { font-weight: 500; }
+.ajit-qr { display: block; width: 180px; height: 180px; margin-top: 8px; border: 1px solid #e2e2e2; border-radius: 10px; background: #ffffff; }
 @media (min-width: 768px) { .ajit-app-name { font-size: 26px; } }
 .ajit-dl {
     box-sizing: border-box;
