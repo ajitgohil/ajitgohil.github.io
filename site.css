@@ -334,3 +334,12 @@ body { background: var(--ds-page); }
 .ajit-figure { margin: 0; display: flex; flex-direction: column; gap: 8px; }
 .ajit-shot { display: block; width: 100%; max-width: 320px; height: auto; margin: 0 auto; border-radius: 14px; border: 1px solid var(--ds-hairline); background: var(--ds-white); }
 .ajit-shot-note { margin: 0; font-size: 15px; color: var(--ds-ink-2); text-align: center; }
+
+.ajit-hero { gap: 12px; }
+.ajit-badge { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; margin: 0; padding: 6px 14px; border-radius: 999px; background: #e6f4ec; color: #0b6a39; font-size: 14px; font-weight: 600; }
+.ajit-hero .file-title { font-size: 40px; line-height: 1.12; }
+.ajit-hero-sub { margin: 0; font-size: 20px; color: var(--ds-ink-2); }
+@media (min-width: 768px) { .ajit-hero .file-title { font-size: 52px; } .ajit-hero-sub { font-size: 22px; } }
+.ajit-trust { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.ajit-trust li { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border: 1px solid var(--ds-hairline); border-radius: 12px; background: var(--ds-white); }
+.ajit-trust-h { font-weight: 600; color: var(--ds-ink); }
