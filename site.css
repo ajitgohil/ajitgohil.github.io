@@ -360,3 +360,5 @@ body { background: var(--ds-page); }
 .ajit-submit { align-self: flex-start; min-height: 56px; padding: 0 24px; font: inherit; font-weight: 600; color: #fff; background: #0b6a39; border: 0; border-radius: 12px; cursor: pointer; }
 .ajit-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .ajit-form-note { margin: 0; font-size: 15px; color: var(--ds-ink-2); }
+
+.ajit-credit { margin-top: 8px; font-size: 14px; line-height: 1.55; }
