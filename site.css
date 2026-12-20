@@ -349,3 +349,14 @@ body { background: var(--ds-page); }
 .ajit-en-list li { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border: 1px solid var(--ds-hairline); border-radius: 12px; background: var(--ds-white); }
 .ajit-en-list li > .file-link { font-weight: 600; }
 .ajit-en-dl { align-self: flex-start; margin-top: 6px; padding: 8px 14px; border-radius: 999px; background: #0b6a39; color: #fff; font-weight: 600; text-decoration: none; }
+
+.ajit-form { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
+.ajit-field { display: flex; flex-direction: column; gap: 6px; }
+.ajit-label { font-weight: 600; }
+.ajit-req { color: #b3261e; }
+.ajit-opt { font-weight: 400; color: var(--ds-ink-2); }
+.ajit-form input[type=text], .ajit-form textarea { width: 100%; box-sizing: border-box; padding: 12px 14px; font: inherit; color: var(--ds-ink); background: var(--ds-white); border: 1px solid var(--ds-hairline); border-radius: 10px; }
+.ajit-form input[type=text]:focus, .ajit-form textarea:focus { outline: 2px solid #0b6a39; outline-offset: 1px; }
+.ajit-submit { align-self: flex-start; min-height: 56px; padding: 0 24px; font: inherit; font-weight: 600; color: #fff; background: #0b6a39; border: 0; border-radius: 12px; cursor: pointer; }
+.ajit-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.ajit-form-note { margin: 0; font-size: 15px; color: var(--ds-ink-2); }
