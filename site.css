@@ -343,3 +343,9 @@ body { background: var(--ds-page); }
 .ajit-trust { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .ajit-trust li { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border: 1px solid var(--ds-hairline); border-radius: 12px; background: var(--ds-white); }
 .ajit-trust-h { font-weight: 600; color: var(--ds-ink); }
+
+.ajit-en-h { margin: 0 0 4px; font-size: 24px; font-weight: 600; color: var(--ds-ink); }
+.ajit-en-list { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.ajit-en-list li { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border: 1px solid var(--ds-hairline); border-radius: 12px; background: var(--ds-white); }
+.ajit-en-list li > .file-link { font-weight: 600; }
+.ajit-en-dl { align-self: flex-start; margin-top: 6px; padding: 8px 14px; border-radius: 999px; background: #0b6a39; color: #fff; font-weight: 600; text-decoration: none; }
